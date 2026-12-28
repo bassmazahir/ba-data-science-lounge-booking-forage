@@ -11,6 +11,5 @@ Virtual job simulation project completed on Forage (*British Airways – Data Sc
 
 - ba_lounge_eligibility.ipynb — Google Colab notebook generating the Heathrow T3 lookup table and justification sheet.
 - ba_customer_booking_rf.ipynb — Google Colab notebook for feature engineering, cross-validation, feature importance plotting, and slide export.
-- feature_importance.png — Bar chart of the top 10 Random Forest predictors.
 
 Original Forage datasets, templates, and the personal completion certificate are intentionally excluded.
